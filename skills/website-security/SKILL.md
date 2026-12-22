@@ -1,6 +1,6 @@
 ---
 name: website-security
-description: Use when building, reviewing or launching any website, online store, admin panel or web API, when adding login, payment, checkout, coupons, file upload, forms, an admin area or an AI feature to one, when setting up the server or static hosting behind it, or when asked for a security check, hardening, a pre-launch review, or "is my site safe".
+description: Use when building, reviewing or launching any website, online store, admin panel or web API, when adding login, payment, checkout, coupons, file upload, forms, an admin area or an AI feature to one, when setting up the server or static hosting behind it, or when asked for a security check, security audit, penetration test (pentest), vulnerability assessment, OWASP review, hardening, a pre-launch review, or "is my site safe".
 ---
 
 # Website security
@@ -11,12 +11,18 @@ A site that works is not the same as a site that survives someone hostile. This 
 
 ## Boundaries
 
-- Test only sites the user owns or has permission to test. If that is unclear, ask first.
+- Test only sites the user owns or has permission to test, and only the agreed domains. If either is unclear, stop and ask. Leave third-party services (CDN, payment, identity providers) alone.
+- Denial of service, mass brute force and deleting data need separate, explicit permission. Prove a hole with the smallest harmless step, then stop.
 - Send attack requests to a local or staging copy. Against production, use only read-only checks (headers, exposed files, bundle scan) unless the user explicitly approves more.
-- Never print a secret you find. Show its type, its location and a masked form.
+- Never print a secret you find. Show its type, its location and a masked form. Do not copy or keep personal data you come across.
 - A leaked secret must be **revoked and replaced**. Deleting it from the code is not a fix: it stays in git history, caches and old builds.
 
 ## Procedure
+
+### 0. Choose the depth
+
+- **Building a site, adding a feature, or a check before launch:** steps 1 to 8.
+- **Penetration test, security audit or OWASP review:** read [references/pentest.md](references/pentest.md) first and settle its scope questions. Then do steps 1 to 8 together with its sections, and use its report format.
 
 ### 1. Map the attack surface
 
@@ -91,6 +97,8 @@ Statuses: **Safe**, **Fixed**, **Open**, **Not applicable** (say why), **Not tes
 1. what is still open, most dangerous first, with what an attacker could do
 2. what only the user can do: DNS records, two-step login, key rotation, provider settings, legal texts
 3. which "not applicable" items come alive if the site later gains accounts, payments or uploads
+
+For each open or fixed hole give a severity (Critical, High, Medium, Low, Info) based on what an attacker gains on this site. Confirm scanner results by hand before listing them.
 
 ## Mistakes that look like safety
 

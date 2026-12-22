@@ -11,6 +11,7 @@ Gerçek siteleri kurarken ve güvenliğini sıkılaştırırken ortaya çıktı.
 - **14 yaygın saldırı:** panele doğrudan girmek, ID değiştirmek, açıkta kalan API anahtarı, fiyatla oynamak, stoksuz ürün siparişi, sahte ödeme, kupon tekrarı, kendini admin yapmak, kod tahmini, yapay zekâyı kandırmak, XSS, sahte dosya yüklemek, açıkta kalan `.env`, SQL enjeksiyonu
 - **Alışılmış listelerde olmayan kötüye kullanımlar:** sıfıra yuvarlanan fiyat, çift sipariş, "başarılı" görünüp kaybolan sipariş, stok kilitleme, Excel formülleri, sahte IP ile aşılan hız sınırı
 - **Sunucu ve barındırma:** güvenlik başlıkları, nginx, SSH, güvenlik duvarı, Docker, systemd, statik barındırma
+- **Kapsamlı sızma testi (izinli):** kapsam, keşif, teknoloji ve CVE tespiti, TLS, oturum ve JWT, yetkilendirme, enjeksiyon türleri, API ve GraphQL, SSRF, tedarik zinciri; şiddet dereceleri ve bulgu formatıyla
 - **Yayına çıkış:** yedek, denetim kaydı, kişisel veri (KVKK/GDPR), e-posta alan adı ve yalnız site sahibinin yapabileceği işler
 
 ## Kurulum
@@ -31,6 +32,8 @@ Gerçek siteleri kurarken ve güvenliğini sıkılaştırırken ortaya çıktı.
 İstediğiniz dilde yazın; rapor da o dilde gelir:
 
 > Yayına almadan önce bu projede güvenlik kontrolü yap.
+
+> Test sunucumuzda izinli sızma testi yap ve raporunu yaz.
 
 > Kupon ve kartla ödeme ekliyoruz. Neler güvenli olmalı?
 

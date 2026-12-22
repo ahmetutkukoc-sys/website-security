@@ -11,6 +11,7 @@ It grew out of building and hardening real sites, and its one rule is: **no evid
 - **14 common attacks:** opening the admin page directly, changing IDs, exposed API keys, edited prices, sold-out orders, fake payments, coupon reuse, signing up as admin, code guessing, prompt injection, XSS, fake uploads, exposed `.env`, SQL injection
 - **Abuse that usual lists miss:** prices that round to zero, double orders, orders lost behind a success page, reserved-stock blocking, spreadsheet formulas, rate limits bypassed with a forged IP
 - **Server and hosting:** security headers, nginx, SSH, firewall, Docker, systemd, static hosts
+- **Full penetration test (authorised):** scope, reconnaissance, technology and CVEs, TLS, sessions and JWT, access control, injection classes, APIs and GraphQL, SSRF, supply chain, with severity levels and a finding format
 - **Launch:** backups, audit log, personal data, email domain, and what only the site owner can do
 
 ## Install
@@ -31,6 +32,8 @@ It grew out of building and hardening real sites, and its one rule is: **no evid
 Ask in any language:
 
 > Run a security check on this project before we launch.
+
+> Do an authorised penetration test of our staging site and write the report.
 
 > We are adding coupons and card payment. What has to be secure?
 
