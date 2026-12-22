@@ -1,0 +1,10 @@
+{
+  "name": "website-security",
+  "description": "Evidence-based security check for websites, online stores and admin panels: 14 common attacks, abuse cases, server hardening and a launch checklist.",
+  "version": "1.0.0",
+  "author": { "name": "ahmetutkukoc-sys", "url": "https://github.com/ahmetutkukoc-sys" },
+  "homepage": "https://github.com/ahmetutkukoc-sys/website-security",
+  "repository": "https://github.com/ahmetutkukoc-sys/website-security",
+  "license": "MIT",
+  "keywords": ["security", "website", "ecommerce", "owasp", "hardening", "checklist"]
+}

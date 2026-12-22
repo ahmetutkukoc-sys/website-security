@@ -1,0 +1,12 @@
+{
+  "name": "website-security",
+  "description": "Security check skill for websites, online stores and admin panels",
+  "owner": { "name": "ahmetutkukoc-sys", "url": "https://github.com/ahmetutkukoc-sys" },
+  "plugins": [
+    {
+      "name": "website-security",
+      "source": "./",
+      "description": "Evidence-based security check for websites, online stores and admin panels"
+    }
+  ]
+}
